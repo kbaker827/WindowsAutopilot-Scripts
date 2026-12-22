@@ -1,4 +1,7 @@
 # WindowsAutopilot-Scripts
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 This is a repository for scripts used for various scenarios with Windows Autopilot. Currently this repository contains the following scripts.
 
 
